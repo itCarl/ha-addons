@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.7.1-1
+
+- Update Vikunja to [v2.7.1](https://vikunja.io/changelog/vikunja-2.7.1-was-released/):
+  41 security fixes, reworked attachment previews and many bug fixes. Upstream
+  recommends updating as soon as possible.
+- The release zips (signed by the Vikunja release key) are pinned to their new SHA256.
+- No configuration changes: all add-on options work as before.
+
 ## 2.7.0-3
 
 - Licensing clarified: new `NOTICE` file - the Vikunja logo used as the add-on icon
