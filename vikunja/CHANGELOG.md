@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.8.0-1
+
+- Update Vikunja to [v2.8.0](https://vikunja.io/changelog/vikunja-2.8.0-was-released/):
+  19 security fixes, a trash bin with undo for deleted tasks and projects, and linking
+  an SSO account to an existing local account.
+- The release zips (signed by the Vikunja release key) are pinned to their new SHA256.
+- No configuration changes: all add-on options work as before.
+
 ## 2.7.1-1
 
 - Update Vikunja to [v2.7.1](https://vikunja.io/changelog/vikunja-2.7.1-was-released/):

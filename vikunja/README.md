@@ -27,7 +27,7 @@ frontend in one process) so it runs supervised on Home Assistant OS.
 
 ## Features
 
-- Official Vikunja **v2.7.1** release binary for `aarch64` and `amd64`, verified
+- Official Vikunja **v2.8.0** release binary for `aarch64` and `amd64`, verified
   against a pinned SHA256 checksum at build time
 - Single lightweight container (Alpine base), built locally on your box
 - SQLite storage in the add-on's persistent data volume — included in normal
@@ -81,5 +81,5 @@ See [DOCS.md](DOCS.md) for full installation, options, maintenance commands, per
 [license-shield]: https://img.shields.io/github/license/itCarl/ha-addons.svg
 [upstream-license-shield]: https://img.shields.io/badge/Vikunja%20license-AGPL--3.0-blue
 [ha-shield]: https://img.shields.io/badge/Home%20Assistant-add--on-41BDF5?logo=homeassistant&logoColor=white
-[vikunja-shield]: https://img.shields.io/badge/Vikunja-v2.7.1-196aff
+[vikunja-shield]: https://img.shields.io/badge/Vikunja-v2.8.0-196aff
 [commit-shield]: https://img.shields.io/github/last-commit/itCarl/ha-addons
