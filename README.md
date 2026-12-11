@@ -58,7 +58,7 @@ These are unofficial add-ons, not affiliated with or endorsed by the projects th
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [vikunja-version-shield]: https://img.shields.io/badge/dynamic/yaml?label=version&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FitCarl%2Fha-addons%2Fmain%2Fvikunja%2Fconfig.yaml
 [ha-shield]: https://img.shields.io/badge/Home%20Assistant-add--on-41BDF5?logo=homeassistant&logoColor=white
-[vikunja-shield]: https://img.shields.io/badge/Vikunja-v2.7.0-196aff
+[vikunja-shield]: https://img.shields.io/badge/Vikunja-v2.7.1-196aff
 [commit-shield]: https://img.shields.io/github/last-commit/itCarl/ha-addons
 [issues-shield]: https://img.shields.io/github/issues/itCarl/ha-addons
 [stars-shield]: https://img.shields.io/github/stars/itCarl/ha-addons?style=social
