@@ -4,9 +4,9 @@ RUN apk add --no-cache curl unzip ca-certificates tzdata jq
 
 # Set by the Home Assistant Supervisor when it builds the add-on (aarch64 or amd64)
 ARG BUILD_ARCH=aarch64
-ARG VIKUNJA_VERSION=2.7.1
-ARG VIKUNJA_SHA256_AARCH64=f9336d8918e99cfadb9ed6f58f8d1a2b30ed30f7393ca2b98dbb3c8abfbdfcfd
-ARG VIKUNJA_SHA256_AMD64=2d0b64a477341977958067a42a32655b74f5e72e6eb02f57942faa19d9ee76ad
+ARG VIKUNJA_VERSION=2.8.0
+ARG VIKUNJA_SHA256_AARCH64=8ef777d1bffaccc7fef2240f6edf93d63be0a49eb5a66b645cf89beff51f45d0
+ARG VIKUNJA_SHA256_AMD64=0b6ba2934bd432eefaa4209b0f96d20b7f7cd7f7be0269dd79071979c4363423
 
 RUN case "${BUILD_ARCH}" in \
       aarch64) ARCH=arm64; SHA256="${VIKUNJA_SHA256_AARCH64}" ;; \
