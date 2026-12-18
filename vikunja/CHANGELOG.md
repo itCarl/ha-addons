@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.9.1-1
+
+- Update Vikunja to [v2.9.1](https://vikunja.io/changelog/vikunja-2.9.0-was-released/)
+  (includes 2.9.0, which had no usable release build): 26 security fixes, bulk editing
+  in list and table views, a new task detail sidebar and a rewritten CalDAV server.
+- Link shares: one of the fixes closes a hole that let any logged-in user read the links
+  of other projects. If you do not trust all users of your instance, delete and recreate
+  existing link shares after updating.
+- `reverse_proxy.trusted_proxies`: when set, Vikunja now trusts only these ranges. List
+  every proxy hop, including private addresses. Leaving it empty still trusts private networks.
+- `files_max_size` below 1 MB is now applied as configured instead of falling back to 20 MB.
+- The release zips (signed by the Vikunja release key) are pinned to their new SHA256.
+- No add-on options were added or removed.
+
 ## 2.8.0-1
 
 - Update Vikunja to [v2.8.0](https://vikunja.io/changelog/vikunja-2.8.0-was-released/):

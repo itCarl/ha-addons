@@ -7,7 +7,7 @@ Self-hosted to-do lists & project management with the official Vikunja server.
 1. Add the repository to your add-on store (see the repository README).
 2. Install the **Vikunja** add-on.
 3. Start the add-on. The first start builds the image and downloads the official
-   Vikunja v2.8.0 release binary for your architecture (`aarch64` or `amd64`) — this can take a few minutes.
+   Vikunja v2.9.1 release binary for your architecture (`aarch64` or `amd64`) — this can take a few minutes.
 4. Open the web UI: `http://<your-ha-host>:3456`.
 5. Register your account. Once all users are created, consider disabling
    `enable_registration` in the add-on configuration.
@@ -75,7 +75,8 @@ needed for webhooks to Home Assistant itself; Vikunja blocks them otherwise.
 
 Behind a reverse proxy, set `ip_extraction` to `xff` and list the proxy networks
 in `trusted_proxies` (comma-separated CIDRs) so logs and rate limits see the real
-client IP.
+client IP. When `trusted_proxies` is set, only these ranges are trusted, so list every
+proxy hop; when empty, private networks are trusted.
 
 ### Option group: `ratelimit`
 
